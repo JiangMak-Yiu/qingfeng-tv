@@ -1,9 +1,9 @@
 {
-  "versionCode": 444,
-  "versionName": "4.3.14",
-  "code": 444,
-  "name": "4.3.14",
+  "versionCode": 445,
+  "versionName": "4.3.15",
+  "code": 445,
+  "name": "4.3.15",
   "url": "https://github.com/JiangMak-Yiu/qingfeng-tv/releases/latest/download/qingfeng-tv.apk",
-  "md5": "513e06d757d3d29a0302e875d2ec7d4a",
-  "notes": "清风TV 4.3.14：GitHub 加速线路自动测速更新，原版联网授权保留。"
+  "md5": "b5c6b8a74506d12f79c4a2dc17524a49",
+  "notes": "电视版搜索页结果方框缩小，自动按屏幕宽度调整列数。"
 }
