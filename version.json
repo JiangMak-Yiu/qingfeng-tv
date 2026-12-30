@@ -1,9 +1,9 @@
 {
-  "versionCode": 445,
-  "versionName": "4.3.15",
-  "code": 445,
-  "name": "4.3.15",
+  "versionCode": 446,
+  "versionName": "4.3.16",
+  "code": 446,
+  "name": "4.3.16",
   "url": "https://github.com/JiangMak-Yiu/qingfeng-tv/releases/latest/download/qingfeng-tv.apk",
-  "md5": "b5c6b8a74506d12f79c4a2dc17524a49",
-  "notes": "电视版搜索页结果方框缩小，自动按屏幕宽度调整列数。"
+  "md5": "06a364180375f93cacd18b91557b38bb",
+  "notes": "电视版新增内置遥控键盘：九键拼音（内置词库）+ 英文全键盘。"
 }
