@@ -1,9 +1,9 @@
 {
-  "versionCode": 443,
-  "versionName": "4.3.13-github",
-  "code": 443,
-  "name": "4.3.13-github",
+  "versionCode": 444,
+  "versionName": "4.3.14-github",
+  "code": 444,
+  "name": "4.3.14-github",
   "url": "https://github.com/JiangMak-Yiu/qingfeng-tv/releases/latest/download/qingfeng-tv.apk",
-  "md5": "815113e414944ed14c62e1b96b1a8011",
-  "notes": "基于清风TV v4.3.13 源码：更新地址改为 GitHub Releases，内置 GitHub 加速线路自动测速，保留原版联网授权。"
+  "md5": "f49694275f65b68fbe750c593e758894",
+  "notes": "测试更新用新版本：更新地址 GitHub Releases + GitHub 加速线路自动测速，原版联网授权保留。"
 }
