@@ -1,5 +1,5 @@
 {
-  "versionCode": 437,
-  "versionName": "4.3.2-github",
-  "notes": "清风TV 修改版：GitHub 自动更新（加速地址测速）+ 原版联网授权"
+  "versionCode": 438,
+  "versionName": "4.3.2-github2",
+  "notes": "修复启动闪退；内置 GitHub 加速地址测速自动更新；恢复原版联网授权。"
 }
