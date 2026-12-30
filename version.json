@@ -1,5 +1,9 @@
 {
-  "versionCode": 438,
-  "versionName": "4.3.2-github2",
-  "notes": "修复启动闪退；内置 GitHub 加速地址测速自动更新；恢复原版联网授权。"
+  "versionCode": 443,
+  "versionName": "4.3.13-github",
+  "code": 443,
+  "name": "4.3.13-github",
+  "url": "https://github.com/JiangMak-Yiu/qingfeng-tv/releases/latest/download/qingfeng-tv.apk",
+  "md5": "815113e414944ed14c62e1b96b1a8011",
+  "notes": "基于清风TV v4.3.13 源码：更新地址改为 GitHub Releases，内置 GitHub 加速线路自动测速，保留原版联网授权。"
 }
