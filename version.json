@@ -1,9 +1,9 @@
 {
-  "versionCode": 447,
-  "versionName": "4.3.17",
-  "code": 447,
-  "name": "4.3.17",
+  "versionCode": 448,
+  "versionName": "4.4.0",
+  "code": 448,
+  "name": "4.4.0",
   "url": "https://github.com/JiangMak-Yiu/qingfeng-tv/releases/latest/download/qingfeng-tv.apk",
-  "md5": "e67fa6e670bb91ef01447dbf91aa3b62",
-  "notes": "修复：切模式/退出时停止 KTV 局域网服务，避免端口占用与旧页面泄漏；音乐前台服务异常退出兜底；更新下载重定向上限；队列并发安全；遥控键盘密码遮罩与窗口清理；关闭自动备份；构建默认版本号改为跟随 AndroidManifest。"
+  "md5": "ba8d9fac1b1bfaef1e7f08a4a6dc6b7e",
+  "notes": "4.4.0：接入自建授权服务端 qingfeng.江江.com（注册/登录/心跳/卡密/版本/封禁），不再依赖 workbuddy 与 ntfy 公共中继；老客户端本地账号自动迁移。"
 }
