@@ -1,9 +1,9 @@
 {
-  "versionCode": 446,
-  "versionName": "4.3.16",
-  "code": 446,
-  "name": "4.3.16",
+  "versionCode": 447,
+  "versionName": "4.3.17",
+  "code": 447,
+  "name": "4.3.17",
   "url": "https://github.com/JiangMak-Yiu/qingfeng-tv/releases/latest/download/qingfeng-tv.apk",
-  "md5": "06a364180375f93cacd18b91557b38bb",
-  "notes": "电视版新增内置遥控键盘：九键拼音（内置词库）+ 英文全键盘。"
+  "md5": "e67fa6e670bb91ef01447dbf91aa3b62",
+  "notes": "修复：切模式/退出时停止 KTV 局域网服务，避免端口占用与旧页面泄漏；音乐前台服务异常退出兜底；更新下载重定向上限；队列并发安全；遥控键盘密码遮罩与窗口清理；关闭自动备份；构建默认版本号改为跟随 AndroidManifest。"
 }
